@@ -14,12 +14,18 @@ int	main()
     std::cout << "- EXIT   : Exit the program" << std::endl;
 	while (1)
 	{
-		std::cout << "judescha > ";
-		std::getline(std::cin, input);
+		if(!std::getline(std::cin, input))
+			return (1);
 		if(input == "ADD")
-			repo.add_contact();
+		{
+			if(repo.add_contact())
+				return (1);
+		}
 		else if(input == "SEARCH")
-			repo.search_contact();
+		{
+			if(repo.search_contact())
+				return (1);
+		}
 		else if(input == "EXIT")
 			break;
 	}
