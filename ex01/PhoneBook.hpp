@@ -7,19 +7,21 @@
 
 class PhoneBook
 {
-  public:
+public:
+
 	PhoneBook();
 	~PhoneBook();
 
 	int add_contact();
 	int search_contact();
 
-  private:
-	Contact contact[8];
-	int index;
-	void print_data(const std::string &info);
-	int print_index();
-	bool check_input(const std::string &prompt, std::string &input);
+private:
+
+	Contact _contact[8];
+	int 	_index;
+	void 	_print_data(const std::string &info);
+	int 	_print_index();
+	bool 	_check_input(const std::string &prompt, std::string &input);
 };
 
 #endif
